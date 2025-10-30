@@ -1,0 +1,302 @@
+[
+    {
+        "id": "1",
+        "mot": "AGREABLE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "2",
+        "mot": "POTENCES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "3",
+        "mot": "BIZZARES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "4",
+        "mot": "VENDEUSE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "5",
+        "mot": "SOUTENIR",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "6",
+        "mot": "MIGNONNE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "7",
+        "mot": "RESERVER",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "8",
+        "mot": "RENTABLE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "9",
+        "mot": "INUTILES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "10",
+        "mot": "ORIGINAL",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "11",
+        "mot": "TRINQUER",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "12",
+        "mot": "FENETRES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "13",
+        "mot": "TOITURES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "14",
+        "mot": "SUSPECTS",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "15",
+        "mot": "MARCHAND",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "16",
+        "mot": "SANDWICH",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "17",
+        "mot": "NEURONES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "18",
+        "mot": "PALPABLE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "19",
+        "mot": "DISTANCE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "20",
+        "mot": "BATTERIE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "21",
+        "mot": "SOUVENIR",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "22",
+        "mot": "OURAGANS",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "23",
+        "mot": "TEMPETES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "24",
+        "mot": "MATERNEL",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "25",
+        "mot": "GUITARES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "26",
+        "mot": "LUNETTES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "27",
+        "mot": "PAPETIER",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "28",
+        "mot": "GORILLES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "29",
+        "mot": "ELEPHANT",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "30",
+        "mot": "PANTALON",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "31",
+        "mot": "UNIFORME",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "32",
+        "mot": "POLICIER",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "33",
+        "mot": "VOITURES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "34",
+        "mot": "MONTAGES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "35",
+        "mot": "AVIATION",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "36",
+        "mot": "NAUTIQUE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "37",
+        "mot": "BALLADES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "38",
+        "mot": "PEINTURE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "39",
+        "mot": "IMPRIMER",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "40",
+        "mot": "CORDAGES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "41",
+        "mot": "SURPRISE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "42",
+        "mot": "ELEMENTS",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "43",
+        "mot": "PLANETES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "44",
+        "mot": "LANTERNE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "45",
+        "mot": "AMATEURS",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "46",
+        "mot": "SYSTEMES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "47",
+        "mot": "COUSINES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "48",
+        "mot": "PORTABLE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "49",
+        "mot": "JURISTES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "50",
+        "mot": "LIONCEAU",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "51",
+        "mot": "RACLETTE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "52",
+        "mot": "MUSICIEN",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "53",
+        "mot": "OUVRIERS",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "54",
+        "mot": "RELANCES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "55",
+        "mot": "PUISSANT",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "56",
+        "mot": "JOYEUSES",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "57",
+        "mot": "POMPIERS",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "58",
+        "mot": "TOILETTE",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "59",
+        "mot": "SENTINEL",
+        "nbDeLettres": "8"
+    },
+    {
+        "id": "60",
+        "mot": "PANTHERE",
+        "nbDeLettres": "8"
+    }
+]
